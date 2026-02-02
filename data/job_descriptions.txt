@@ -1,0 +1,85 @@
+Job Title: Data Analyst
+We are looking for a Data Analyst with strong skills in Python, SQL, and data analysis.
+Responsibilities include building dashboards, analyzing large datasets, and collaborating
+with cross-functional teams. Experience with Tableau, Power BI, and basic machine learning
+is a plus. Knowledge of cloud platforms such as AWS is preferred.
+
+---
+
+Job Title: Machine Learning Engineer
+Seeking a Machine Learning Engineer with experience in Python, machine learning,
+and deep learning. The role involves building and deploying ML models, working with
+large datasets, and collaborating with data scientists. Experience with AWS, Docker,
+and model monitoring is required.
+
+---
+
+Job Title: Software Engineer (AI Platform)
+We are hiring a Software Engineer to work on AI-powered platforms. Strong experience
+in Python, APIs, and cloud infrastructure is required. Familiarity with LLMs,
+AI agents, LangChain, and distributed systems is a plus.
+
+---
+
+Job Title: Business Analyst
+The Business Analyst will work with stakeholders to gather requirements and analyze data.
+Strong SQL skills, Excel proficiency, and experience with data visualization tools are required.
+Python knowledge and experience working with analytics teams is a plus.
+
+---
+
+Job Title: Data Scientist
+Looking for a Data Scientist with experience in Python, SQL, machine learning,
+and statistical analysis. Responsibilities include building predictive models,
+data cleaning, and communicating insights. Experience with cloud platforms
+and MLOps tools is preferred.
+
+---
+
+Job Title: AI Engineer
+We are seeking an AI Engineer to develop intelligent systems using LLMs and AI agents.
+Strong Python skills, experience with LangChain or similar frameworks, and understanding
+of machine learning concepts are required. Knowledge of cloud services such as AWS or Azure
+is a plus.
+
+---
+
+Job Title: Software Engineer (Backend)
+Backend Software Engineer role focusing on Python-based services and APIs.
+Experience with databases, SQL, cloud infrastructure, Docker, and Kubernetes is required.
+Exposure to data pipelines and machine learning systems is a plus.
+
+---
+
+Job Title: Data Engineer
+Hiring a Data Engineer with strong Python and SQL skills. Responsibilities include
+building data pipelines, ETL processes, and maintaining data infrastructure.
+Experience with cloud platforms, data warehouses, and workflow orchestration tools is required.
+
+---
+
+Job Title: AI Research Engineer
+This role involves working on cutting-edge AI research and applied machine learning.
+Strong background in Python, machine learning, and deep learning is required.
+Experience with LLMs, AI agents, and experimentation workflows is highly desirable.
+
+---
+
+Job Title: Product Data Analyst
+The Product Data Analyst will analyze user behavior and product metrics.
+Strong SQL and Python skills are required. Experience with A/B testing,
+data visualization, and analytics tools is preferred.
+
+---
+
+Job Title: Applied Scientist
+We are looking for an Applied Scientist to design and deploy machine learning solutions.
+Strong Python skills, experience with ML models, and data analysis are required.
+Experience working with cloud platforms and production ML systems is a plus.
+
+---
+
+Job Title: AI Solutions Engineer
+AI Solutions Engineer responsible for designing AI-driven applications.
+Experience with Python, APIs, cloud services, and AI/ML workflows is required.
+Familiarity with LLMs, AI agents, and end-to-end system design is preferred.
